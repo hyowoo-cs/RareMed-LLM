@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+checkpoints/
+*.bin
+*.safetensors
+.vscode/
+.idea/
+.DS_Store
