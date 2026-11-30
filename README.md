@@ -1,5 +1,7 @@
 # RareMed-LLM (2026 version)
 
+[![CI](https://github.com/hyowoo-cs/RareMed-LLM/actions/workflows/ci.yml/badge.svg)](https://github.com/hyowoo-cs/RareMed-LLM/actions/workflows/ci.yml)
+
 A pipeline for adapting small open-source LLMs (Llama) to a low-resource medical domain, **hyperhidrosis** (excessive sweating), using LoRA fine-tuning and expert-in-the-loop review.
 
 > 2026 rebuild of my 2024–2026 assistive-AI project. The original code was lost when my previous laptop was reformatted, so this version re-implements the pipeline. This repository is currently a pipeline scaffold: the data generator writes placeholder question–answer pairs, and no model has been trained or benchmarked yet.
